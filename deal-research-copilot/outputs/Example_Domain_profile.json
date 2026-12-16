@@ -1,0 +1,190 @@
+{
+    "generated_at": "2026-12-15T08:48:38.283801+00:00",
+    "profile_status": "pending",
+    "company_overview": {
+        "company_name": "Example Domain",
+        "website": "https://example.com",
+        "domain": "example.com",
+        "industry": "Test",
+        "headquarters": null,
+        "business_model": null,
+        "description": null
+    },
+    "research_sections": {
+        "Company Overview": {
+            "business_description": {
+                "verified": [],
+                "pending": [],
+                "rejected": [],
+                "total_candidates": 0
+            },
+            "industry": {
+                "verified": [],
+                "pending": [],
+                "rejected": [],
+                "total_candidates": 0
+            },
+            "headquarters": {
+                "verified": [],
+                "pending": [],
+                "rejected": [],
+                "total_candidates": 0
+            },
+            "ownership": {
+                "verified": [],
+                "pending": [],
+                "rejected": [],
+                "total_candidates": 0
+            }
+        },
+        "Products & Services": {
+            "product_service_candidate": {
+                "verified": [],
+                "pending": [],
+                "rejected": [
+                    {
+                        "fact_id": 3,
+                        "field_name": "product_service_candidate",
+                        "value": "This is not a service; avoid relying on it for testing and monitoring purposes.",
+                        "source_id": 3,
+                        "source_title": "Example Domain",
+                        "source_url": "https://example.com/",
+                        "evidence_snippet": null,
+                        "review_status": "rejected",
+                        "confidence": "low",
+                        "extraction_method": "python_rule_based"
+                    }
+                ],
+                "total_candidates": 1
+            },
+            "products_services": {
+                "verified": [],
+                "pending": [],
+                "rejected": [],
+                "total_candidates": 0
+            }
+        },
+        "Company Information": {
+            "founded_year": {
+                "verified": [],
+                "pending": [],
+                "rejected": [],
+                "total_candidates": 0
+            },
+            "employee_count": {
+                "verified": [],
+                "pending": [],
+                "rejected": [],
+                "total_candidates": 0
+            },
+            "revenue": {
+                "verified": [],
+                "pending": [],
+                "rejected": [],
+                "total_candidates": 0
+            },
+            "business_model": {
+                "verified": [],
+                "pending": [],
+                "rejected": [],
+                "total_candidates": 0
+            }
+        },
+        "Customers & Market": {
+            "key_customers": {
+                "verified": [],
+                "pending": [],
+                "rejected": [],
+                "total_candidates": 0
+            },
+            "competitors": {
+                "verified": [],
+                "pending": [],
+                "rejected": [],
+                "total_candidates": 0
+            }
+        },
+        "Transaction History": {
+            "acquisition_history": {
+                "verified": [],
+                "pending": [],
+                "rejected": [],
+                "total_candidates": 0
+            }
+        }
+    },
+    "verified_information": [],
+    "unverified_research_candidates": [],
+    "rejected_candidates": [
+        {
+            "fact_id": 3,
+            "field_name": "product_service_candidate",
+            "value": "This is not a service; avoid relying on it for testing and monitoring purposes.",
+            "source_id": 3,
+            "source_title": "Example Domain",
+            "source_url": "https://example.com/",
+            "evidence_snippet": null,
+            "review_status": "rejected",
+            "confidence": "low",
+            "extraction_method": "python_rule_based"
+        }
+    ],
+    "source_metadata": [
+        {
+            "fact_id": 2,
+            "field_name": "page_title",
+            "value": "Example Domain",
+            "source_id": 3,
+            "source_title": "Example Domain",
+            "source_url": "https://example.com/",
+            "evidence_snippet": null,
+            "review_status": "verified",
+            "confidence": "low",
+            "extraction_method": "python_rule_based"
+        }
+    ],
+    "sources": [
+        {
+            "source_id": 3,
+            "title": "Example Domain",
+            "url": "https://example.com/",
+            "crawl_status": "success",
+            "retrieved_at": "2026-12-15 01:46:00",
+            "http_status": 200,
+            "content_hash": "06fe21c5fbf716d5b7fc1ef87cd418a375d9523ad36a951a1e3182a8f42526af",
+            "source_type": "unknown",
+            "quality_label": "unknown"
+        }
+    ],
+    "research_gaps": [
+        {
+            "field_name": "business_description",
+            "description": "Required research field has not been identified.",
+            "status": "open"
+        },
+        {
+            "field_name": "industry",
+            "description": "Required research field has not been identified.",
+            "status": "open"
+        },
+        {
+            "field_name": "headquarters",
+            "description": "Required research field has not been identified.",
+            "status": "open"
+        },
+        {
+            "field_name": "ownership",
+            "description": "Required research field has not been identified.",
+            "status": "open"
+        }
+    ],
+    "summary": {
+        "total_sources": 1,
+        "successful_sources": 1,
+        "source_metadata_records": 1,
+        "verified_facts": 0,
+        "unverified_candidates": 0,
+        "rejected_candidates": 1,
+        "open_research_gaps": 4
+    }
+}
