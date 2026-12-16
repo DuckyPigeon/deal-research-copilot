@@ -2,7 +2,7 @@
 
 A local-first, human-in-the-loop pipeline for M&A and market diligence, built with Python, SQLite and Streamlit.
 
-It automates target company profiling and reduces the risk of LLM hallucinations through source-health scoring, claim deduplication and analyst verification, then exports the results to Excel.
+It automates target company profiling with rule-based extraction, source-health scoring, claim deduplication and analyst verification, then exports the results to Excel. Built with AI coding assistants.
 
 ## Key Capabilities
 
@@ -21,42 +21,30 @@ It automates target company profiling and reduces the risk of LLM hallucinations
 ## Screenshots
 
 ### Excel Workbook
-<!-- ![Excel workbook](docs/excel-export.png) -->
 <img width="928" height="701" alt="image" src="https://github.com/user-attachments/assets/aa6204a0-413b-4018-9db2-45f783d5001e" />
 [Microsoft_research (1).xlsx](https://github.com/user-attachments/files/36430484/Microsoft_research.1.xlsx)
 
-
-
 ### Company Overview and Coverage Tracking
-<!-- ![Company overview](docs/overview.png) -->
 <img width="1788" height="910" alt="image" src="https://github.com/user-attachments/assets/ff81d98d-b1ee-48c7-b783-458826406aa1" />
 <img width="1837" height="761" alt="image" src="https://github.com/user-attachments/assets/1c1eb919-d5f7-4d8a-bbb6-643137e20be7" />
 <img width="1495" height="602" alt="image" src="https://github.com/user-attachments/assets/1e537f4e-4774-4e2a-a04c-eb79b8df07bd" />
 
-
-
-
 ### Claims Review
-<!-- ![Claims review](docs/claims-review.png) -->
 <img width="1810" height="929" alt="image" src="https://github.com/user-attachments/assets/9b17a75f-bb6b-4b15-bbfe-6e0027044f30" />
 <img width="1816" height="888" alt="image" src="https://github.com/user-attachments/assets/3910644b-fc7d-4341-b32d-4656915dac35" />
-
 
 ## Quickstart
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/deal-research-copilot.git
-cd deal-research-copilot
+git clone https://github.com/DuckyPigeon/deal-research-copilot.git
+cd deal-research-copilot/deal-research-copilot
 
 # Install dependencies
 pip install -r requirements.txt
 
 # Launch the app
 streamlit run app.py
-
-# Run the tests (in a separate terminal)
-pytest
 ```
 
 ## Project Structure
@@ -73,7 +61,7 @@ deal-research-copilot/
 │   ├── crawler.py              # Bounded web collection
 │   ├── source_health.py        # Source origin and usability classification
 │   ├── extractor.py            # Field and metadata extraction
-│   ├── enrichment.py           # Rule-based and LLM-assisted enrichment
+│   ├── enrichment.py           # Rule-based enrichment
 │   ├── claim_consolidation.py  # Exact-match claim deduplication
 │   ├── claim_quality.py        # Confidence and evidence scoring
 │   ├── validator.py            # Verification state and gap resolution
